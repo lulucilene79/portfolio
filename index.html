@@ -4,65 +4,105 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Lucilene Cristina — Creative Strategist</title>
-<meta name="description" content="Estratégia criativa e copy para anúncios de DTC, e-commerce e marcas.">
+<meta name="description" content="Estratégia criativa e copy para anúncios de DTC, e-commerce e marcas. Marketing digital, criativos que param o scroll e vendem.">
 <style>
   :root{
-    --bg:#070b1a; --bg2:#0b1128; --card:#0e1531; --line:#1d2750;
-    --text:#f4f6ff; --muted:#a7b0d4; --pink:#ff2e88; --pink2:#ff5ea8;
+    --bg:#02061c; --bg2:#04102e; --card:rgba(10,32,74,.55); --line:rgba(56,189,248,.35);
+    --text:#eef7ff; --muted:#a9c6e8; --cyan:#00d9ff; --blue:#2f7bff; --violet:#7c5cff; --amber:#ffb35c;
   }
   *{margin:0;padding:0;box-sizing:border-box}
   html{scroll-behavior:smooth}
-  body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6}
+  body{
+    background:
+      radial-gradient(900px 500px at 85% -5%, rgba(0,217,255,.20), transparent 60%),
+      radial-gradient(800px 600px at -10% 30%, rgba(47,123,255,.16), transparent 60%),
+      radial-gradient(700px 500px at 110% 75%, rgba(124,92,255,.14), transparent 60%),
+      linear-gradient(180deg,#02061c 0%,#03102e 45%,#02061c 100%);
+    color:var(--text);
+    font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    line-height:1.65; overflow-x:hidden;
+  }
   a{color:inherit;text-decoration:none}
-  .wrap{max-width:1100px;margin:0 auto;padding:0 24px}
-  header{position:sticky;top:0;background:rgba(7,11,26,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
-  .nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0}
-  .logo{font-weight:800;letter-spacing:.02em}
-  .logo span{color:var(--pink)}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px;position:relative;z-index:2}
+  /* tijolinhos sutis, como na imagem de inspiração */
+  .bricks{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.35;
+    background:
+      repeating-linear-gradient(0deg, transparent 0 34px, rgba(56,189,248,.05) 34px 35px),
+      repeating-linear-gradient(90deg, transparent 0 74px, rgba(56,189,248,.045) 74px 75px);
+  }
+  header{position:sticky;top:0;z-index:20;background:rgba(2,8,32,.72);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;justify-content:space-between;align-items:center;padding:15px 0}
+  .logo{font-weight:850;letter-spacing:.02em}
+  .logo span{background:linear-gradient(90deg,var(--cyan),var(--blue));-webkit-background-clip:text;background-clip:text;color:transparent}
   .nav nav{display:flex;gap:28px;color:var(--muted);font-size:.95rem}
-  .nav nav a:hover{color:var(--text)}
-  section{padding:88px 0}
-  section.alt{background:var(--bg2)}
-  .label{color:var(--pink);font-weight:700;text-transform:uppercase;letter-spacing:.14em;font-size:.8rem;margin-bottom:14px}
-  h1{font-size:clamp(2.6rem,7vw,4.6rem);line-height:1.05;font-weight:900}
-  h2{font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.15;font-weight:850;margin-bottom:18px}
-  h3{font-size:1.15rem;font-weight:750;margin-bottom:8px}
+  .nav nav a:hover{color:var(--cyan);text-shadow:0 0 14px rgba(0,217,255,.8)}
+  section{padding:92px 0;position:relative}
+  .label{color:var(--cyan);font-weight:750;text-transform:uppercase;letter-spacing:.18em;font-size:.78rem;margin-bottom:14px;text-shadow:0 0 16px rgba(0,217,255,.65)}
+  h1{font-size:clamp(2.7rem,7vw,4.8rem);line-height:1.04;font-weight:920;letter-spacing:-.01em}
+  h1 .grad{background:linear-gradient(92deg,#fff 10%,var(--cyan) 55%,var(--blue) 90%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 22px rgba(0,217,255,.35))}
+  h2{font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.15;font-weight:860;margin-bottom:18px}
+  h3{font-size:1.15rem;font-weight:760;margin-bottom:8px}
   p{color:var(--muted);max-width:68ch}
-  .role{color:var(--pink);font-weight:800;font-size:clamp(1.1rem,2.6vw,1.5rem);margin:14px 0 18px}
-  .hero p.lead{font-size:1.15rem}
-  .ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
-  .btn{display:inline-block;padding:13px 28px;border-radius:999px;font-weight:700;border:1px solid var(--line)}
-  .btn.primary{background:var(--pink);border-color:var(--pink);color:#fff}
-  .btn.primary:hover{background:var(--pink2)}
-  .btn.ghost:hover{border-color:var(--pink);color:var(--pink2)}
-  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:56px}
-  .stat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
-  .stat b{display:block;font-size:2rem;color:var(--pink);line-height:1.1}
-  .stat span{color:var(--muted);font-size:.92rem}
-  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:36px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
+  /* HERO com a imagem holográfica */
+  .hero{padding:0;min-height:92vh;display:flex;align-items:center;
+    background:
+      linear-gradient(90deg, rgba(2,6,28,.96) 0%, rgba(2,10,40,.88) 42%, rgba(2,10,40,.35) 72%, rgba(2,10,40,.15) 100%),
+      linear-gradient(0deg, #02061c 0%, transparent 26%),
+      url('hero-holografico.webp') right top / cover no-repeat;
+  }
+  .hero-inner{padding:110px 0 90px;max-width:640px}
+  .badge{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--line);border-radius:999px;padding:7px 16px;font-size:.85rem;color:#cdeaff;background:rgba(6,30,70,.5);box-shadow:0 0 24px rgba(0,217,255,.18) inset,0 0 18px rgba(0,217,255,.12);margin-bottom:26px}
+  .badge i{width:8px;height:8px;border-radius:50%;background:var(--cyan);box-shadow:0 0 12px var(--cyan);animation:pulse 2s infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+  .role{font-weight:850;font-size:clamp(1.1rem,2.6vw,1.5rem);margin:16px 0 18px;color:var(--cyan);text-shadow:0 0 20px rgba(0,217,255,.55)}
+  .hero p.lead{font-size:1.16rem;color:#c9def7}
+  .ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
+  .btn{display:inline-block;padding:14px 30px;border-radius:999px;font-weight:760;border:1px solid var(--line);transition:.25s}
+  .btn.primary{background:linear-gradient(92deg,var(--cyan),var(--blue));border-color:transparent;color:#00182e;box-shadow:0 0 28px rgba(0,217,255,.45)}
+  .btn.primary:hover{box-shadow:0 0 42px rgba(0,217,255,.75);transform:translateY(-2px)}
+  .btn.ghost{background:rgba(6,30,70,.45);color:#dff3ff}
+  .btn.ghost:hover{border-color:var(--cyan);color:var(--cyan);box-shadow:0 0 24px rgba(0,217,255,.3)}
+  .chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:38px}
+  .chip{display:inline-flex;align-items:center;gap:8px;font-size:.86rem;color:#cdeaff;border:1px solid var(--line);background:rgba(6,30,70,.45);border-radius:999px;padding:8px 15px;box-shadow:0 0 18px rgba(0,217,255,.10)}
+  .chip svg{width:16px;height:16px;stroke:var(--cyan);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 6px rgba(0,217,255,.9))}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:60px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;backdrop-filter:blur(10px);box-shadow:0 0 30px rgba(0,120,255,.12)}
+  .stat b{display:block;font-size:2.1rem;line-height:1.1;background:linear-gradient(90deg,var(--cyan),#8be9ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .stat span{color:var(--muted);font-size:.93rem}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:38px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px;backdrop-filter:blur(10px);transition:.25s}
+  .card:hover{border-color:rgba(0,217,255,.75);box-shadow:0 0 34px rgba(0,217,255,.22);transform:translateY(-3px)}
+  .card .ico{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;border:1px solid var(--line);background:rgba(0,60,120,.35);margin-bottom:16px;box-shadow:0 0 20px rgba(0,217,255,.18)}
+  .card .ico svg{width:23px;height:23px;stroke:var(--cyan);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 7px rgba(0,217,255,.9))}
   .card p{font-size:.98rem}
-  .steps{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:36px}
-  .step{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
-  .step b.num{display:block;color:var(--pink);font-size:1.7rem;font-weight:900;margin-bottom:8px}
+  .steps{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:38px}
+  .step{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;backdrop-filter:blur(10px);position:relative}
+  .step b.num{display:block;font-size:1.8rem;font-weight:920;margin-bottom:8px;background:linear-gradient(90deg,var(--cyan),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
   .step p{font-size:.92rem}
-  .project{display:grid;grid-template-columns:280px 1fr;gap:28px;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px;margin-top:24px}
-  .poster{aspect-ratio:9/16;border-radius:16px;display:flex;align-items:flex-end;padding:20px;font-weight:850;font-size:1.35rem;line-height:1.2;color:#fff}
-  .poster.a{background:linear-gradient(160deg,#24306e,#ff2e88)}
-  .poster.b{background:linear-gradient(160deg,#5b1230,#ff7a59)}
-  .poster.c{background:linear-gradient(160deg,#0f3d3a,#1db9a6)}
+  .project{display:grid;grid-template-columns:280px 1fr;gap:28px;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px;margin-top:24px;backdrop-filter:blur(10px);transition:.25s}
+  .project:hover{border-color:rgba(0,217,255,.7);box-shadow:0 0 38px rgba(0,160,255,.20)}
+  .poster{aspect-ratio:9/16;border-radius:18px;display:flex;align-items:flex-end;padding:20px;font-weight:860;font-size:1.35rem;line-height:1.2;color:#fff;border:1px solid rgba(140,230,255,.45);position:relative;overflow:hidden}
+  .poster::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 3px,rgba(255,255,255,.05) 3px 4px)}
+  .poster.a{background:linear-gradient(165deg,#062a6e,#0090ff 70%,#00d9ff)}
+  .poster.b{background:linear-gradient(165deg,#2a1660,#6d4dff 65%,#00b7ff)}
+  .poster.c{background:linear-gradient(165deg,#003b4d,#00a8b5 60%,#37f2d4)}
   .tags{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 16px}
-  .tag{font-size:.78rem;font-weight:700;color:var(--pink2);border:1px solid var(--line);border-radius:999px;padding:4px 12px}
+  .tag{font-size:.78rem;font-weight:720;color:#9be8ff;border:1px solid var(--line);border-radius:999px;padding:4px 12px;background:rgba(0,50,110,.35)}
   .spec{width:100%;border-collapse:collapse;font-size:.95rem}
-  .spec td{padding:9px 0;border-bottom:1px solid var(--line);vertical-align:top}
-  .spec td:first-child{width:150px;color:var(--pink2);font-weight:700;padding-right:16px}
+  .spec td{padding:9px 0;border-bottom:1px solid rgba(56,189,248,.18);vertical-align:top}
+  .spec td:first-child{width:150px;color:var(--cyan);font-weight:720;padding-right:16px}
   .spec td:last-child{color:var(--muted)}
-  .note{margin-top:22px;font-size:.95rem}
+  .note{margin-top:24px;font-size:.96rem;border-left:3px solid var(--amber);padding-left:16px;color:#d8e9fb}
   .contact{text-align:center}
   .contact p{margin:0 auto}
   .contact .ctas{justify-content:center}
-  footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.9rem;text-align:center}
-  @media(max-width:820px){
+  .glowline{height:1px;background:linear-gradient(90deg,transparent,var(--cyan),transparent);opacity:.55;box-shadow:0 0 18px rgba(0,217,255,.8)}
+  footer{padding:30px 0;color:var(--muted);font-size:.9rem;text-align:center;position:relative;z-index:2}
+  @media(max-width:860px){
+    .hero{background:
+      linear-gradient(180deg, rgba(2,6,28,.55) 0%, rgba(2,8,36,.92) 55%, #02061c 100%),
+      url('hero-holografico.webp') right top / cover no-repeat}
+    .hero-inner{padding:340px 0 70px}
     .stats,.grid2{grid-template-columns:1fr}
     .steps{grid-template-columns:1fr 1fr}
     .project{grid-template-columns:1fr}
@@ -72,6 +112,7 @@
 </style>
 </head>
 <body>
+<div class="bricks"></div>
 <header>
   <div class="wrap nav">
     <div class="logo">Lucilene <span>Cristina</span></div>
@@ -85,13 +126,22 @@
 
 <section class="hero">
   <div class="wrap">
-    <div class="label">Portfólio</div>
-    <h1>Lucilene Cristina</h1>
-    <div class="role">Creative Strategist — DTC · Ecom · Brand</div>
-    <p class="lead">Estratégia criativa e copy para anúncios que fazem a pessoa parar, assistir e clicar. Estudo o público, encontro o ângulo certo e transformo isso em criativos prontos para testar — com método, não com achismo.</p>
-    <div class="ctas">
-      <a class="btn primary" href="#contato">Falar comigo</a>
-      <a class="btn ghost" href="#projetos">Ver projetos</a>
+    <div class="hero-inner">
+      <div class="badge"><i></i> Marketing digital · Criativos que vendem</div>
+      <h1>Lucilene<br><span class="grad">Cristina</span></h1>
+      <div class="role">Creative Strategist — DTC · Ecom · Brand</div>
+      <p class="lead">Estratégia criativa e copy para anúncios que fazem a pessoa parar, assistir e clicar. Estudo o público, encontro o ângulo certo e transformo isso em criativos prontos para testar — com método, não com achismo.</p>
+      <div class="ctas">
+        <a class="btn primary" href="#contato">Falar comigo</a>
+        <a class="btn ghost" href="#projetos">Ver projetos</a>
+      </div>
+      <div class="chips">
+        <span class="chip"><svg viewBox="0 0 24 24"><path d="M2 9a15 15 0 0 1 20 0M5.5 12.5a10 10 0 0 1 13 0M9 16a5 5 0 0 1 6 0"/><circle cx="12" cy="19.5" r="1" fill="currentColor"/></svg> Social media</span>
+        <span class="chip"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3Z"/></svg> E-commerce</span>
+        <span class="chip"><svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.6"/><circle cx="17" cy="20" r="1.6"/><path d="M2 3h3l2.6 12.5a1.5 1.5 0 0 0 1.5 1.2h7.9a1.5 1.5 0 0 0 1.5-1.2L20.5 7H6"/></svg> TikTok Shop</span>
+        <span class="chip"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg> Pesquisa de audiência</span>
+        <span class="chip"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg> Testes criativos</span>
+      </div>
     </div>
     <div class="stats">
       <div class="stat"><b>3</b><span>frentes de conteúdo em operação própria</span></div>
@@ -101,7 +151,7 @@
   </div>
 </section>
 
-<section class="alt" id="historia">
+<section id="historia">
   <div class="wrap">
     <div class="label">História</div>
     <h2>Começando na estratégia criativa, praticando todos os dias</h2>
@@ -110,33 +160,49 @@
   </div>
 </section>
 
+<div class="wrap"><div class="glowline"></div></div>
+
 <section>
   <div class="wrap">
     <div class="label">O que eu trago</div>
     <h2>Diferenciais</h2>
     <div class="grid2">
-      <div class="card"><h3>Pesquisa de audiência</h3><p>Reviews, comentários e anúncios concorrentes viram matéria-prima: é da linguagem real do público que saem os melhores ângulos.</p></div>
-      <div class="card"><h3>Ângulos e hooks</h3><p>Para cada produto, vários ganchos de categorias diferentes, mapeados pelo nível de consciência de quem vai assistir.</p></div>
-      <div class="card"><h3>Brief pronto para produção</h3><p>Hook, mecanismo, prova e CTA em uma página — quem grava ou gera o criativo sabe exatamente o que fazer.</p></div>
-      <div class="card"><h3>Volume com consistência</h3><p>Rotina de produção em lote mantendo fidelidade ao produto: o criativo mostra exatamente o que a pessoa vai receber.</p></div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></div>
+        <h3>Pesquisa de audiência</h3><p>Reviews, comentários e anúncios concorrentes viram matéria-prima: é da linguagem real do público que saem os melhores ângulos.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M13 2 4.5 13.5H11L9.5 22 19 9.5h-6.5L13 2Z"/></svg></div>
+        <h3>Ângulos e hooks</h3><p>Para cada produto, vários ganchos de categorias diferentes, mapeados pelo nível de consciência de quem vai assistir.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div>
+        <h3>Brief pronto para produção</h3><p>Hook, mecanismo, prova e CTA em uma página — quem grava ou gera o criativo sabe exatamente o que fazer.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-2.6-6.4M21 4v5h-5"/></svg></div>
+        <h3>Volume com consistência</h3><p>Rotina de produção em lote mantendo fidelidade ao produto: o criativo mostra exatamente o que a pessoa vai receber.</p>
+      </div>
     </div>
     <p class="note">Posicionamento ético: nada de celebridade falsa, deepfake ou promessa que a marca não consegue sustentar.</p>
   </div>
 </section>
 
-<section class="alt">
+<section>
   <div class="wrap">
     <div class="label">Método</div>
     <h2>Como eu trabalho</h2>
     <div class="steps">
-      <div class="step"><b class="num">1</b><h3>Pesquisa</h3><p>Público, produto, concorrentes e linguagem real de quem compra.</p></div>
-      <div class="step"><b class="num">2</b><h3>Ângulos</h3><p>Ideias de abordagem por nível de consciência, do problema à oferta.</p></div>
-      <div class="step"><b class="num">3</b><h3>Brief</h3><p>Roteiro curto e direto: gancho, desenvolvimento, prova e CTA.</p></div>
-      <div class="step"><b class="num">4</b><h3>Teste</h3><p>Variações de gancho para descobrir o que para o scroll.</p></div>
-      <div class="step"><b class="num">5</b><h3>Escala</h3><p>O que funciona ganha novas versões; o que não funciona, sai.</p></div>
+      <div class="step"><b class="num">01</b><h3>Pesquisa</h3><p>Público, produto, concorrentes e linguagem real de quem compra.</p></div>
+      <div class="step"><b class="num">02</b><h3>Ângulos</h3><p>Ideias de abordagem por nível de consciência, do problema à oferta.</p></div>
+      <div class="step"><b class="num">03</b><h3>Brief</h3><p>Roteiro curto e direto: gancho, desenvolvimento, prova e CTA.</p></div>
+      <div class="step"><b class="num">04</b><h3>Teste</h3><p>Variações de gancho para descobrir o que para o scroll.</p></div>
+      <div class="step"><b class="num">05</b><h3>Escala</h3><p>O que funciona ganha novas versões; o que não funciona, sai.</p></div>
     </div>
   </div>
 </section>
+
+<div class="wrap"><div class="glowline"></div></div>
 
 <section id="projetos">
   <div class="wrap">
@@ -194,7 +260,7 @@
   </div>
 </section>
 
-<section class="alt contact" id="contato">
+<section class="contact" id="contato">
   <div class="wrap">
     <div class="label">Contato</div>
     <h2>Vamos conversar?</h2>
