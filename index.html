@@ -85,6 +85,13 @@
   .poster::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 3px,rgba(255,255,255,.05) 3px 4px)}
   .poster.vid{padding:0;background:#000}
   .poster.vid video{width:100%;height:100%;object-fit:cover;display:block;border-radius:18px}
+
+  .transcript{margin-top:16px;background:rgba(0,60,160,.18);border:1px solid rgba(0,217,255,.25);border-radius:14px;padding:16px 18px}
+  .transcript .t-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px}
+  .transcript .t-label{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--ciano);font-weight:700}
+  .t-btn{cursor:pointer;border:1px solid rgba(0,217,255,.45);background:transparent;color:var(--mut);border-radius:999px;padding:4px 14px;font-size:13px;font-weight:600}
+  .t-btn.on{background:linear-gradient(120deg,var(--azul),var(--ciano));color:#02122e;border-color:transparent}
+  .transcript p{font-size:15px;color:#cfe6ff}
   .poster.a{background:linear-gradient(165deg,#062a6e,#0090ff 70%,#00d9ff)}
   .poster.b{background:linear-gradient(165deg,#2a1660,#6d4dff 65%,#00b7ff)}
   .poster.c{background:linear-gradient(165deg,#003b4d,#00a8b5 60%,#37f2d4)}
@@ -237,6 +244,11 @@
           <tr><td>Tese</td><td>Interceptar uma decisão cara (o delivery de hoje), mudar o diagnóstico — não é falta de vontade, é falta de preparo — e apresentar o freezer como solução, fechando com um contraste de preço que é fato do produto: o livro custa menos que um pedido. A psicologia vem de criativos vencedores do nicho, com embalagem nova e um inimigo seguro: o delivery.</td></tr>
           <tr><td>CTA</td><td>Learn More (Saiba Mais), com garantia de 30 dias</td></tr>
         </table>
+        <div class="transcript">
+          <div class="t-head"><span class="t-label">Transcrição</span><button type="button" class="t-btn on" onclick="trocaT(this,'en')">English</button><button type="button" class="t-btn" onclick="trocaT(this,'pt')">Português</button></div>
+          <p class="t-en">Before you order delivery tonight, look at this first, because what messes up your eating isn't a lack of willpower. It's getting home at seven at night, opening the fridge, finding nothing ready, and opening the delivery app. Now imagine opening the freezer and dinner is already waiting for you. Seasoned chicken, rice, vegetables cooked just right. Just heat it up. In a few minutes, it's on your plate and delivery loses its appeal. Home cooked food, delicious and ready. No delivery fee. No waiting for the driver. No guilt afterward. You cook one afternoon and the freezer works for you all week long. And the book costs less than one delivery order, starting at 10.90. Tap learn more and tomorrow's dinner is already taken care of. If you don't like it, you have a 30 day guarantee.</p>
+          <p class="t-pt" style="display:none">Antes de pedir delivery hoje à noite, olha isso aqui primeiro, porque o que fura a sua alimentação não é falta de força de vontade. É chegar em casa às sete da noite, abrir a geladeira, não encontrar nada pronto e abrir o aplicativo de delivery. Agora imagina abrir o freezer e o jantar já estar te esperando. Frango temperado, arroz, legumes no ponto certo. É só aquecer. Em poucos minutos está no seu prato, e o delivery perde a graça. Comida de casa, gostosa e pronta. Sem taxa de entrega. Sem esperar o motoboy. Sem aquela culpa depois. Você cozinha numa tarde e o freezer trabalha por você a semana inteira. E o livro custa menos que um pedido de delivery: a partir de 10,90. Toca em Saiba Mais e o jantar de amanhã já fica resolvido. Se não gostar, você tem 30 dias de garantia.</p>
+        </div>
       </div>
     </article>
 
@@ -254,6 +266,11 @@
           <tr><td>Tese</td><td>Uma audiência que já conhece o produto, está consciente da proposta e tem objeções sobre preço e credibilidade pode responder melhor a uma demonstração real, com tempo, uso alternado e contexto de compra, do que a mais uma promessa. A honestidade sobre os limites do uso em casa pode reduzir a sensação de propaganda e sustentar a parte do vídeo em que o clareamento aparece.</td></tr>
           <tr><td>CTA</td><td>Link da loja oficial, com garantia de 30 dias (reembolso se não gostar)</td></tr>
         </table>
+        <div class="transcript">
+          <div class="t-head"><span class="t-label">Transcrição</span><button type="button" class="t-btn on" onclick="trocaT(this,'en')">English</button><button type="button" class="t-btn" onclick="trocaT(this,'pt')">Português</button></div>
+          <p class="t-en">Everyone keeps asking if Cicatribem actually works. I'm not gonna tell you it works — I'm gonna show you 30 days, for real. This is my underarm today. I've bought so much stuff that did absolutely nothing, so I'm just as skeptical as you are. I got it from the official store, because a lot of people have been getting fakes. Today's photo is my starting point. This is exactly how it looks right now. Here are the rules: I'm using it for 30 days, because that's the minimum the product page says you need to actually judge the results. I'm following the brand's directions exactly: only at night, wash it off in the morning, and sunscreen every single day. First week, just a little bit, every other day. No other brightening products, and every photo in the same lighting, same spot, no filters. That's it: put it on at night, wash it off in the morning. Is it gonna work? Honestly, I have no idea. I'll come back and show you what changed and what didn't. Okay, it changed a little already. It's a bit red, though. The first few days it stung and tingled a little — the packaging actually warns that can happen. I did what the brand recommends: a small amount, every other day, and the stinging went away. Today's the day: same lighting, same spot, no filter. Let me show you. Did it actually get lighter? Tell me what you think in the comments. I know my happy face doesn't prove anything, but look at day one... and look at it now. This was my result. It's not a guarantee of anything. If you want to try it, it's in the orange cart right below.</p>
+          <p class="t-pt" style="display:none">Todo mundo fica perguntando se o Cicatribem funciona mesmo. Eu não vou te dizer que funciona — vou te mostrar 30 dias, de verdade. Essa é a minha axila hoje. Eu já comprei tanta coisa que não fez absolutamente nada, então eu sou tão cética quanto você. Comprei na loja oficial, porque muita gente tem recebido falsificações. A foto de hoje é o meu ponto de partida. É exatamente assim que está agora. Aqui estão as regras: vou usar por 30 dias, porque esse é o mínimo que a página do produto diz que você precisa para julgar o resultado de verdade. Estou seguindo as instruções da marca exatamente: só à noite, lavar de manhã e protetor solar todos os dias. Na primeira semana, só um pouquinho, dia sim, dia não. Nenhum outro produto clareador, e todas as fotos na mesma luz, no mesmo lugar, sem filtro. É isso: passa à noite, lava de manhã. Será que vai funcionar? Sinceramente, eu não faço ideia. Vou voltar e mostrar o que mudou e o que não mudou. Ok, já mudou um pouquinho. Está meio vermelho, porém. Nos primeiros dias ardeu e pinicou um pouco — a embalagem avisa que isso pode acontecer. Fiz o que a marca recomenda: pouca quantidade, dia sim, dia não, e o ardor passou. Hoje é o dia: mesma luz, mesmo lugar, sem filtro. Deixa eu te mostrar. Clareou mesmo? Me conta nos comentários o que você achou. Eu sei que a minha cara de feliz não prova nada, mas olha o dia um... e olha agora. Esse foi o meu resultado. Não é garantia de nada. Se você quiser testar, está no carrinho laranja aqui embaixo.</p>
+        </div>
       </div>
     </article>
 
@@ -276,5 +293,14 @@
 <footer>
   <div class="wrap">© 2026 Lucilene Cristina — Creative Strategy Portfolio</div>
 </footer>
+
+<script>
+function trocaT(btn,lang){
+  var box=btn.closest('.transcript');
+  box.querySelectorAll('.t-btn').forEach(function(b){b.classList.toggle('on',b===btn)});
+  box.querySelector('.t-en').style.display=(lang==='en')?'block':'none';
+  box.querySelector('.t-pt').style.display=(lang==='pt')?'block':'none';
+}
+</script>
 </body>
 </html>
